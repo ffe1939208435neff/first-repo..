@@ -11,5 +11,6 @@ int main() {
         charge = (unit - 300) * 0.65 + 300 * 0.5;
     }
     printf("Electricity Charge: %.2f\n", charge);
+    zzzzzzZZZZZZZZZ
     return 0;
 }   
