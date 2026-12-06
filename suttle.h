@@ -12,4 +12,5 @@ int main() {
     }
     printf("Electricity Charge: %.2f\n", charge);
     return 0;
+    shfoiigidyidfivd
 }   
